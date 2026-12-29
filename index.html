@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101018" />
+    <meta name="description" content="A few simple questions to look back on 2026 and look ahead to 2027." />
+    <title>Your 2026, in Your Words</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <div class="topline"><span class="topline-mark" aria-hidden="true">✦</span> A MOMENT TO LOOK BACK</div>
+        <div class="hero-copy">
+          <p class="hero-kicker">Before the year turns</p>
+          <h1>Your 2026,<br /><em>in your words.</em></h1>
+          <p class="intro">Every year leaves us with something. Take a moment to share a good memory, something that changed you, and what you hope for next.</p>
+        </div>
+        <div class="hero-orbit" aria-hidden="true"><span>✦</span><i>✧</i></div>
+        <div class="hero-footer"><span>TAKE A MOMENT</span><span class="footer-line"></span><span>SHARE WHAT FEELS RIGHT</span></div>
+      </header>
 
+      <section class="music-card" aria-label="Year-end soundtrack">
+        <div class="music-copy">
+          <span class="music-label">A SONG FOR THE MOMENT</span>
+          <p>“Yeh Shaam Mastani”</p>
+          <a href="https://youtu.be/3nfIUisEqa8?si=mohS3rC6j53j4mjl" target="_blank" rel="noopener noreferrer">Listen on YouTube ↗</a>
+        </div>
+        <audio id="reflectionSong" controls autoplay loop preload="metadata" aria-label="Yeh Shaam Mastani">
+          <source src="yeshyammastani.mp3" type="audio/mpeg" />
+          Your browser does not support audio playback. Use the YouTube link instead.
+        </audio>
+      </section>
+
+      <form id="reflectionForm" novalidate>
+        <section class="form-card" aria-labelledby="note-title">
+          <div class="section-heading">
+            <div class="section-index">A SHORT YEAR-END REFLECTION</div>
+            <h2 id="note-title">The moments that mattered.</h2>
+            <p>Answer a few—or just the one you like. Every question is optional.</p>
+          </div>
+
+          <div class="field">
+            <label for="name">Your name <span class="optional">(optional)</span></label>
+            <input id="name" name="name" type="text" placeholder="Name" autocomplete="name" maxlength="100" />
+          </div>
+
+          <div class="field">
+            <label for="highlight">What was one good thing about your 2026?</label>
+            <textarea id="highlight" name="highlight" rows="2" placeholder="A moment, a person, or something you did…" maxlength="1200"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="lesson">What did you gain, lose, or learn this year?</label>
+            <textarea id="lesson" name="lesson" rows="2" placeholder="Share whatever comes to mind…" maxlength="1200"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="honesty">Is there anything you didn’t get to say this year? <span class="optional">(optional)</span></label>
+            <textarea id="honesty" name="honesty" rows="2" placeholder="Only if you feel like sharing." maxlength="1200"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="hope">What are you hoping for in 2027?</label>
+            <textarea id="hope" name="hope" rows="2" placeholder="A hope, a plan, or just a feeling…" maxlength="1200"></textarea>
+          </div>
+        </section>
+
+        <div class="submit-area">
+          <p class="privacy-note"><span aria-hidden="true">✦</span> Your answers will open in WhatsApp as a message to the person who shared this link. Review them and tap Send when you’re ready.</p>
+          <button type="submit">Send my reflection <span aria-hidden="true">↗</span></button>
+          <p class="submit-hint">Share only what you’re comfortable sharing. You can leave any answer blank.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <footer><span class="footer-star" aria-hidden="true">✦</span><p>Here’s to carrying the good forward.</p><span class="footer-year">WELCOME, 2027</span></footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
